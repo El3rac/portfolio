@@ -149,6 +149,7 @@ const CATEGORIES = [
       { youtubeId: "UZ1ZXpc_VTw", roles: ["Script", "Montage", "Voix"] }, // Le Plus Grand Plot Twist Du Cinéma (Incendies)
       { youtubeId: "-kGbWhWJNQo", roles: ["Script", "Montage", "Voix"] }, // Quand le film spoil sa propre fin (Le Tombeau des lucioles) — reupload
       { youtubeId: "TlV9ujHvok0", roles: ["Script", "Montage", "Voix"] }, // Vidéo E.T.
+      { youtubeId: "PTsCjmIJI08", roles: ["Script", "Montage", "Voix"] }, // le vrai monstre de Dune
     ],
   },
 ];
