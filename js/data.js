@@ -150,6 +150,7 @@ const CATEGORIES = [
       { youtubeId: "-kGbWhWJNQo", roles: ["Script", "Montage", "Voix"] }, // Quand le film spoil sa propre fin (Le Tombeau des lucioles) — reupload
       { youtubeId: "TlV9ujHvok0", roles: ["Script", "Montage", "Voix"] }, // Vidéo E.T.
       { youtubeId: "PTsCjmIJI08", roles: ["Script", "Montage", "Voix"] }, // le vrai monstre de Dune
+      { youtubeId: "u23WcGMCHuk", roles: ["Script", "Montage", "Voix"] }, // Tout Projet Dernière Chance est caché dans cette scène
     ],
   },
 ];
