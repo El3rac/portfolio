@@ -90,7 +90,7 @@ const CATEGORIES = [
       { youtubeId: "M7zfNSlJTPo", roles: ["Script", "Réalisation", "Voix"] }, // 400 joueurs recréent les châteaux de France
       { youtubeId: "NqPgb7V-Zwo", roles: ["Script", "Montage", "Réalisation"] },
       { youtubeId: "M_XAJq9nCiw", roles: ["Script", "Montage", "Réalisation"] }, // J'ai abandonné mon IA dans Minecraft
-      { youtubeId: "CyhUWl2BfXY", roles: ["Cadrage"] }, // titre à compléter
+      { youtubeId: "CyhUWl2BfXY", roles: ["Cadrage"] }, // Visite CEA
     ],
   },
   {
