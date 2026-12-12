@@ -54,7 +54,7 @@ const PROFILE = {
    - "title" est optionnel : si tu ne le mets pas, il est récupéré automatiquement.
    - "roles" (optionnel) : liste de badges affichés sur la vidéo, ex: ["Script"],
      ["Script", "Montage"]. Valeurs libres, mais on utilise pour l'instant :
-     "Script", "Montage", "Réalisation", "Voix".
+     "Script", "Montage", "Réalisation", "Voix", "Cadrage".
    - La section "Quelques exemples de vidéos" de l'accueil se remplit toute
      seule (si une clé API YouTube est configurée) : la vidéo la plus vue de
      chaque chaîne + toutes les vidéos publiées il y a moins de 30 jours.
@@ -90,6 +90,7 @@ const CATEGORIES = [
       { youtubeId: "M7zfNSlJTPo", roles: ["Script", "Réalisation", "Voix"] }, // 400 joueurs recréent les châteaux de France
       { youtubeId: "NqPgb7V-Zwo", roles: ["Script", "Montage", "Réalisation"] },
       { youtubeId: "M_XAJq9nCiw", roles: ["Script", "Montage", "Réalisation"] }, // J'ai abandonné mon IA dans Minecraft
+      { youtubeId: "CyhUWl2BfXY", roles: ["Cadrage"] }, // titre à compléter
     ],
   },
   {

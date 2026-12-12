@@ -6,6 +6,7 @@
     "montage": "role-montage",
     "réalisation": "role-realisation",
     "voix": "role-voix",
+    "cadrage": "role-cadrage",
   };
 
   const NEW_BADGE_DAYS = 30;
@@ -115,6 +116,7 @@
     montage: () => `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>`,
     "réalisation": () => `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="1"/><path d="M3 8l2-5h4l-2 5M9 8l2-5h4l-2 5M15 8l2-5h2l-1 5"/></svg>`,
     voix: () => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>`,
+    cadrage: () => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="2.5"/></svg>`,
   };
 
   // "PT1H2M3S" (format YouTube) -> "1:02:03"

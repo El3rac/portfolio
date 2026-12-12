@@ -483,13 +483,15 @@ a{ color: inherit; text-decoration: none; }
   border-radius: 999px;
 }
 .role-badge svg{ width: 11px; height: 11px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
-/* Famille de 4 teintes "métal" (or/argent/cuivre/bronze) plutôt que des couleurs sans rapport : cohérent avec l'esprit "récompense de cinéma". */
+/* Famille de teintes "métal" (or/argent/cuivre/bronze/acier) plutôt que des couleurs sans rapport : cohérent avec l'esprit "récompense de cinéma". */
 .role-badge.role-script{ background: rgba(var(--accent-rgb),0.15); color: var(--accent); border: 1px solid rgba(var(--accent-rgb),0.4); }
 .role-badge.role-montage{ background: rgba(201,204,209,0.12); color: #c9ccd1; border: 1px solid rgba(201,204,209,0.35); }
 .role-badge.role-realisation{ background: rgba(201,112,74,0.16); color: #c9704a; border: 1px solid rgba(201,112,74,0.4); }
 .role-badge.role-voix{ background: rgba(154,106,63,0.18); color: #b58057; border: 1px solid rgba(154,106,63,0.45); }
+.role-badge.role-cadrage{ background: rgba(138,164,191,0.14); color: #8aa4bf; border: 1px solid rgba(138,164,191,0.4); }
 /* En thème clair, l'argent du badge Montage était illisible sur fond blanc : version plus foncée */
 :root[data-theme="light"] .role-badge.role-montage{ color: #5f636a; background: rgba(95,99,106,0.10); border-color: rgba(95,99,106,0.35); }
+:root[data-theme="light"] .role-badge.role-cadrage{ color: #4d6884; background: rgba(77,104,132,0.10); border-color: rgba(77,104,132,0.35); }
 .video-title{
   font-size: 0.95rem;
   font-weight: 600;
