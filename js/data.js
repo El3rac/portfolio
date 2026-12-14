@@ -152,6 +152,7 @@ const CATEGORIES = [
       { youtubeId: "TlV9ujHvok0", roles: ["Script", "Montage", "Voix"] }, // Vidéo E.T.
       { youtubeId: "PTsCjmIJI08", roles: ["Script", "Montage", "Voix"] }, // le vrai monstre de Dune
       { youtubeId: "u23WcGMCHuk", roles: ["Script", "Montage", "Voix"] }, // Tout Projet Dernière Chance est caché dans cette scène
+      { youtubeId: "QRj4rgfikyw", roles: ["Script", "Montage", "Voix"] }, // Le plus grande ruse de l'Odyssée (c'est pas le cheval)
     ],
   },
 ];
